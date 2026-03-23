@@ -1,0 +1,13 @@
+http:
+  addr: ":8080"
+
+database:
+  url: "postgres://postgres:postgres@localhost:15432/productbench?sslmode=disable"
+
+redis:
+  addr: "localhost:16379"
+  password: ""
+  db: 0
+
+cache:
+  ttl: 30s
